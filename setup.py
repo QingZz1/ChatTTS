@@ -1,6 +1,20 @@
 import os
 from setuptools import setup, find_packages
 
+install_requires = [
+    "numpy",
+    "torch",
+    "torchaudio",
+    "transformers",
+    "safetensors",
+    "soundfile",
+    "tqdm",
+    "pyyaml",
+    "englib",
+    "fsspec",
+    "requests",
+]
+
 version = "v0.0.0"
 
 setup(
@@ -13,6 +27,7 @@ setup(
     author_email="open-source@2noise.com",
     maintainer="fumiama",
     url="https://github.com/2noise/ChatTTS",
+    install_requires=install_requires,
     packages=find_packages(include=["ChatTTS", "ChatTTS.*"]),
     package_data={
         "ChatTTS.res": ["homophones_map.json", "sha256_map.json"],
