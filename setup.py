@@ -22,6 +22,7 @@ setup(
         "numba",
         "numpy<3.0.0",
         "pybase16384",
+        "requests",
         "torch>=2.1.0",
         "torchaudio",
         "tqdm",
